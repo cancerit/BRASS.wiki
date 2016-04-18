@@ -26,3 +26,5 @@ mkdir -p 2bit
 ````
 
 Brass expects 4 of these files with 'N.fa.2bit' as the extension so if you subset the input ensure you still have 4 files.
+
+NOTE: An assumption is made that you are running on `x86_64` linux, if not you may need to build `faToTwoBit` from [source](https://github.com/ENCODE-DCC/kentUtils), but first check to see if pre-compiled binaries are available for your platform [here](http://hgdownload.cse.ucsc.edu/admin/exe/).
