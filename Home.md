@@ -4,4 +4,5 @@ This area contains various guides to help you set up reference files for the ove
 * [Regions of excessive depth](Regions-of-excessive-sequencing-depth) `-depth|d`
 * [Genome Cache File](Genome-Cache-File) `-g_cache|gc`
 * [Viral Sequences](Viral-sequences) `-viral|vi`
+* [Microbial Sequences](Microbial-sequences) `-microbe|mi`
 
