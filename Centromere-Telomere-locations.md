@@ -2,11 +2,11 @@
 
 This data is accessible for many species from UCSC:
 
-[image here]
+[[https://github.com/cancerit/BRASS/wiki/images/ucscCentTelTables.png|alt=ucscCentTelTables]]
 
 Select the relevant species and build, along with the fields indicated above.  You will need to set a filter as follows:
 
-[another image]
+[[https://github.com/cancerit/BRASS/wiki/images/ucscCentTelFilter.png|alt=ucscCentTelFilter]]
 
 Using the resulting data you construct a tab separated file following the format of this [file](https://github.com/cancerit/BRASS/blob/dev/perl/share/Rdefaults/Human.GRCh37.CentTelo.tsv):
 
