@@ -5,4 +5,5 @@ This area contains various guides to help you set up reference files for the ove
 * [Genome Cache File](Genome-Cache-File) `-g_cache|gc`
 * [Viral Sequences](Viral-sequences) `-viral|vi`
 * [Microbial Sequences](Microbial-sequences) `-microbe|mi`
-* [Generate GC bins](Generate-GC-bins) `-gcbins|-b`
+* [Centromere-Telomere-locations](Centromere Telomere locations) `-centtel|ct`
+* [Generate GC bins](Generate-GC-bins) `-gcbins|b`
