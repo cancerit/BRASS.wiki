@@ -10,4 +10,4 @@ This area contains various guides to help you set up reference files for the ove
 
 ## Results info:
 
-* BEDPE - [fusion flag](fusion-flag)
+* BEDPE - [Fusion flag](Fusion-flag)
