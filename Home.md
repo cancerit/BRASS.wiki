@@ -7,3 +7,7 @@ This area contains various guides to help you set up reference files for the ove
 * [Microbial Sequences](Microbial-sequences) `-microbe|mi`
 * [Centromere Telomere locations](Centromere-Telomere-locations) `-centtel|ct`
 * [Generate GC bins](Generate-GC-bins) `-gcbins|b`
+
+## Results info:
+
+* BEDPE - [fusion flag](fusion-flag)
