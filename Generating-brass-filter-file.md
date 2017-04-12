@@ -41,4 +41,5 @@ $ (grep '^#' brass_np.groups;\
  grep -v '^#' brass_np.groups | sort -k1,1 -k3,3n -k4,4n -k5,5 -k7,7n -k8,8n) > brass_np.srt.groups
 $ bgzip -c brass_np.srt.groups > brass_np.groups.gz
 $ tabix -p bed brass_np.groups.gz
+$ tabix -s 1 -b 3 -e 4 -0 brass_np.groups.gz
 ````
