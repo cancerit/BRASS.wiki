@@ -34,8 +34,14 @@ $ brass-group merged_normals.bam -o brass_np.groups
 
 Depending on the number of samples merged this can require lots of memory.
 
-### 4. Convert to an indexable format
-
+### 4. Convert to an indexable format post version v6.0.0 and above
+````
+$ ( grep '^#' ../brass_np.groups;\
+cat ../brass_np.groups | perl -ane 'next if ($_=~/^#/); printf "%s%s%s%s\t%s\n", $F[0],$F[1],$F[4],$F[5],join("\t",@F[1..$#F]);' | sort -k1,1 -k3,3n -k4,4n -k7,7n -k8,8n ) > brass_np.srt.groups
+$ bgzip -c brass_np.srt.groups > brass_np.groups.gz
+$ tabix -s 1 -b 3 -e 4 -0 brass_np.groups.gz
+````
+### 5. Convert to an indexable format pre version 5.4.1 and below
 ````
 $ (grep '^#' brass_np.groups;\
  grep -v '^#' brass_np.groups | sort -k1,1 -k3,3n -k4,4n -k5,5 -k7,7n -k8,8n) > brass_np.srt.groups
