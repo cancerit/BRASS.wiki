@@ -49,7 +49,7 @@ $ (grep '^#' brass_np.groups;\
 $ bgzip -c brass_np.srt.groups > brass_np.groups.gz
 $ tabix -s 1 -b 3 -e 4 -0 brass_np.groups.gz
 ````
-#### c. Make pre v5.4.1 `brass_np.groups.gz` files compatible with v6.0.0
+#### c. Convert pre v5.4.1 `brass_np.groups.gz` to v6.0.0 format
 ````
 ( zgrep '^#' ../brass_np.groups.gz;\
 zcat ../brass_np.groups | perl -ane 'next if ($_=~/^#/); printf "%s%s%s%s\t%s\n", $F[0],$F[1],$F[4],$F[5],join("\t",@F[1..$#F]);' | sort -k1,1 -k3,3n -k4,4n -k7,7n -k8,8n ) > brass_np.srt.groups
