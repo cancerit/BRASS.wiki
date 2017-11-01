@@ -55,3 +55,14 @@ BEDPE file format:
 | 4           | 4         | 114974732        | 4          | 115115727         | -               | G             | Chr.4- 114974733(32)--G--115115728(27) Chr.4- (score 94)      | 
 | 8           | 6         | 126370389        | 6          | 134006924         | GGCAAATATACTCTT | -             | Chr.6- 126370389] GGCAAATATACTCTT [134006924 Chr.6 (score 95) | 
 | 32          | 1         | 241559717        | 12         | 132126269         | -               | -             | Chr.1- 241559717][132126269 Chr.12 (score 90)                 | 
+
+### Incomplete alignment for query to target assembly
+
+When the assembled reads do not completely match the ends of the reference based target additional notation is added to the `Chr.X` elements of the 'Phase II output':
+
+```
+Chr.17  290000(200)--NNN--1350000(44)  Chr.17[@17]  (score 75)
+Chr.3  186000000] NNN [11600000  Chr.16-[@651]  (score 94)
+```
+
+This denotes where the divergence occurs, if considered the low end (internally) the value is the point the query starts to match.  If the high end (internally) it is the point the query starts to diverge.  Scores are adjusted accordingly.
