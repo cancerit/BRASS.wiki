@@ -4,9 +4,13 @@ This data is accessible for many species from UCSC:
 
 [[https://github.com/cancerit/BRASS/wiki/images/ucscCentTelTables.png|alt=ucscCentTelTables]]
 
-Select the relevant species and build, along with the fields indicated above.  You will need to set a filter as follows:
+(image is an example, select relevant species/build)
+
+Select the relevant species and build, along with the fields indicated above.  You will need to set a filters, see following information also.
 
 [[https://github.com/cancerit/BRASS/wiki/images/ucscCentTelFilter.png|alt=ucscCentTelFilter]]
+
+Unfortunately UCSC change the data in the tables quite regularly.  In more recent builds it appears that there is a specific `Centromeres` track.  If the above didn't give centromere outputs you will need to gather data from the new table getting min/max values for each chromosome.
 
 Using the resulting data you construct a tab separated file following the format of this [file](https://github.com/cancerit/BRASS/blob/dev/perl/share/Rdefaults/Human.GRCh37.CentTelo.tsv):
 
