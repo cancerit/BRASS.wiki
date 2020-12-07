@@ -30,4 +30,4 @@ echo '#chrom  chromStart      chromEnd        name    gieStain' \
 | perl -ane 'print join(qq{\t}, $F[0],0,$F[1],$F[0],q{gneg}).qq{\n};' > cytoband.txt
 ```
 
-Please note you should ensure only thee main contigs are included, as per the `centTelo.txt` file.
+Please note you should ensure only the main contigs are included, as per the `centTelo.txt` file.
