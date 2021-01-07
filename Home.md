@@ -12,5 +12,6 @@ This area contains various guides to help you set up reference files for the ove
 
 * [BEDPE](BEDPE)
 * BEDPE - [Fusion flag](Fusion-flag)
+* [Intermediates and filtering](intermediates-and-filtering)
 
 Reference with: [Landscape of somatic mutations in 560 breast cancer whole genome sequences. Nik-Zainal S, et al.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4910866/#S10title)
