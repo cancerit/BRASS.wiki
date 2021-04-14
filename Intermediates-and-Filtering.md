@@ -16,7 +16,7 @@ This is the raw output from the grouping algorithm:
 * Hits repeat (`.` unless repeat filtering was used)
 * N columns of read NAMES from each sample (see #NSAMPLES in header) ordered as per the header
 
-## `intermediated.tar.gz` - complete listing
+## `intermediates.tar.gz` - complete listing
 
 ```
 $ tar -ztf $SAMPLE.brass.intermediates.tar.gz 
