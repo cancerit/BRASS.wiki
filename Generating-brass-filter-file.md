@@ -57,3 +57,18 @@ $ bgzip -c brass_np.srt.groups > brass_np.srt.groups.gz
 $ tabix -s 1 -b 3 -e 4 -0 brass_np.srt.groups.gz
 
 ````
+
+### Format of v6.0.0+ filter file
+
+| Column | Description |
+| ---- | ---- |
+| 1 | Composite of Low chr, Low strand, High chr, High strand.  Low chr is not retained as a dedicated col |
+| 2 | Low strand | 
+| 3 | Low start |
+| 4 | Low end |
+| 5 | High chr |
+| 6 | High strand | 
+| 7 | High start |
+| 8 | High end |
+| 9 -> 9+(N-1) | abberant read pair count from sample (as ordered by header) |
+| 9+N -> END | name of abberant pairs by sample (as ordered by header) |
