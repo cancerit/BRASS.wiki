@@ -8,7 +8,17 @@ This area contains various guides to help you set up reference files for the ove
 * [Centromere Telomere locations](Centromere-Telomere-locations) `-centtel|ct`
 * [Generate GC bins](Generate-GC-bins) `-gcbins|b`
 * [Getting cytoband file](Cytoband) `-cytoband|cb`
-## Results info:
+
+## Primary outputs
+
+| File                           | Description                                                                              |
+|--------------------------------|------------------------------------------------------------------------------------------|
+| `*.mt.brass.brm.bam`           | Mutant sample aberrantly paired reads excluding high depth regions and skipped contigs   |
+| `*.wt.brass.brm.bam`           | Wildtype sample aberrantly paired reads excluding high depth regions and skipped contigs |
+| `*.brass.annot.bedpe.gz`       | Final output in bedpe format                                                             |
+| `*.brass.annot.vcf.gz`         | Final output in vcf format                                                               |
+| `*.brass.ngscn.abs_cn.bw`      | BigWig absolute copynumber                                                               |
+| `*.brass.intermediates.tar.gz` | Intermediate files                                                                       |
 
 * [BEDPE](BEDPE)
 * BEDPE - [Fusion flag](Fusion-flag)
