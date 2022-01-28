@@ -1,5 +1,7 @@
 This area contains various guides to help you set up reference files for the overall processing script `brass.pl`.
 
+BRASS is only suitable for Whole genome sequencing experiments. 
+
 * [Generating brass filter file](Generating-brass-filter-file) `-filter|f`
 * [Regions of excessive depth](Regions-of-excessive-sequencing-depth) `-depth|d`
 * [Genome Cache File](Genome-Cache-File) `-g_cache|gc`
